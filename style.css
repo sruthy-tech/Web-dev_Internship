@@ -1,0 +1,33 @@
+body {
+    font-family: Arial;
+    background-color: #94df31;
+    text-align: center;
+    margin: 20px;
+}
+
+h1 {
+    color: darkred;
+}
+
+p {
+    font-size: 18px;
+    color: #333;
+}
+
+img {
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: darkred;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: red;
+}
